@@ -8,6 +8,8 @@ from pathlib import Path
 from driftspace.crew_projection import CrewProjection
 
 
+import utils.transport
+import utils.session
 WORLD = "synthetic-review-world"
 HUMAN = "synthetic_captain"
 HANDLES = {
